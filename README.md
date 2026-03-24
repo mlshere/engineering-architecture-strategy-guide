@@ -16,16 +16,6 @@
 
 The Engineering Manifesto is an interactive guide that helps engineering leaders and architects make better technical decisions. It provides frameworks for navigating trade-offs, assessing risks, and documenting architectural choices.
 
-## ✨ Key Concepts
-
-### Strategic Vision
-Engineering leadership is the art of navigating **Trade-offs**. Every technical decision is a business decision in disguise. We must validate tools not just for their capabilities, but for their impact on hiring, maintenance, and long-term scalability.
-
-### The Greenfield/Brownfield Duality
-Whether you are building a new app from scratch or migrating a legacy system, the principles of risk assessment remain the same. We use **Risk Tables** and **Point Systems** to move from subjective opinions to objective architecture.
-
-### The 'Reasonable Decision' Philosophy
-In architecture, there is rarely a "perfect" decision. There is only the **most reasonable decision** given the current constraints (time, budget, team skill, market maturity). A senior architect's value lies in their ability to justify *why* a specific path was taken, documenting the trade-offs and the risks accepted.
 
 ## 🚀 Getting Started
 
