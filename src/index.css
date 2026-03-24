@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  @media print {
+    @page {
+      margin: 2cm;
+    }
+    
+    body {
+      background: white !important;
+      color: black !important;
+    }
+
+    aside, header, footer, .progress-bar {
+      display: none !important;
+    }
+
+    main {
+      margin-left: 0 !important;
+      padding: 0 !important;
+      width: 100% !important;
+    }
+
+    .page-break-after-always {
+      page-break-after: always;
+      break-after: page;
+    }
+
+    /* Ensure charts and diagrams are visible in print */
+    .recharts-responsive-container {
+      width: 100% !important;
+      height: 300px !important;
+    }
+
+    /* Force background colors in print */
+    * {
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+  }
+}
